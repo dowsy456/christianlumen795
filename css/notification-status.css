@@ -1,0 +1,17 @@
+.profile-status-dot { display: block; width: 12px; height: 12px; border-radius: 50%; background: #64cf9c; }
+.profile-status-dot[data-state="dnd"],
+.members-sidebar .member-status-dot[data-state="dnd"],
+.user-profile-presence[data-state="dnd"]::before { background: #ef5b66; }
+.profile-status-menu .msg-menu-btn[aria-checked="true"] { background: var(--wall-wash-strong, rgba(100, 160, 215, .12)); }
+.user-profile-avatar.can-set-status { cursor: pointer; }
+.user-profile-avatar.can-set-status:focus-visible { outline: 2px solid var(--wall-accent, #8ebeea); outline-offset: 4px; }
+
+/* The handset uses the same green, amber and red as the corresponding status. */
+.members-sidebar .member-status-dot[data-device="mobile"]:not([data-state="offline"]),
+.user-profile-presence[data-device="mobile"]:not([data-state="offline"])::before {
+  box-sizing: border-box; width: 11px; height: 16px; border-radius: 3px;
+  border: 2px solid var(--phone-status, #68d7ae); border-bottom-width: 4px;
+  background: var(--wall-canvas, #141d27); box-shadow: 0 0 0 1.5px var(--wall-canvas, #141d27);
+}
+[data-device="mobile"][data-state="idle"] { --phone-status: #edbf77; }
+[data-device="mobile"][data-state="dnd"] { --phone-status: #ef5b66; }
