@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Chat App</title>
+  <link rel="stylesheet" href="../css/spotify.css">
+  <link rel="stylesheet" href="../css/context-menu-refresh.css">
+  <link rel="stylesheet" href="../css/media-fixes.css">
+  <link rel="stylesheet" href="../css/call-layout.css">
+  <link rel="stylesheet" href="../css/sidebar-refresh.css">
+  <link rel="stylesheet" href="player.css">
+  <link rel="stylesheet" href="tray.css">
+</head>
+<body data-mode="chat">
+  <main class="tray" id="sidebar-nav-surface">
+    <header><img src="../desktop/assets/chat-app.png" alt=""><div><h1 id="room">Chat App</h1><p id="status" hidden></p></div></header>
+    <nav id="controls" aria-label="Call controls"></nav>
+    <div class="player-slot"><span id="sidebar-call" hidden></span></div>
+    <footer>
+      <button data-action="open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>Open</button>
+      <button data-action="quit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M6.5 5.5a9 9 0 1 0 11 0"/></svg>Quit</button>
+    </footer>
+  </main>
+  <script src="tray-environment.js"></script>
+  <script src="../js/ui/dom-and-mobile.js"></script>
+  <script src="../js/ui/chat-popovers.js"></script>
+  <script src="../js/ui/tooltips.js"></script>
+  <script src="../js/profiles/photo-editor.js"></script>
+  <script src="../js/profiles/avatar-defaults.js"></script>
+  <script src="../js/profiles/avatars.js"></script>
+  <script src="../js/chat/presence.js"></script>
+  <script src="artwork.js"></script>
+  <script src="jams.js"></script>
+  <script src="player.js"></script>
+  <script src="tray.js"></script>
+</body>
+</html>
