@@ -1,0 +1,11 @@
+{
+  "desktopVersion": "2.10.0",
+  "webVersion": "2026.11.30-4",
+  "assetRevision": "20261130-call-editor-navigation",
+  "createdAt": "2026-12-01T03:48:19Z",
+  "source": "Call joining, screenshot size, Music navigation, room permissions, mobile status and call tooltips",
+  "nativeBridge": 1,
+  "mobileRevision": 2026113004,
+  "nativeBinaryChanged": false,
+  "nativeSourceChanged": false
+}
